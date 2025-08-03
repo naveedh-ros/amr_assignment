@@ -1,0 +1,21 @@
+# ROS 2 build, install, log folders
+build/
+install/
+log/
+
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Temporary files
+*.swp
+*~
+
+# Editor folders and files
+.vscode/
+.idea/
+*.bak
+*.tmp
+
+# Large database files to avoid pushing by mistake
+*.db
